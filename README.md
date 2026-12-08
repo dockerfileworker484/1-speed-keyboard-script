@@ -1,6 +1,6 @@
 ![+1 Speed Keyboard Escape Candy & Chocolate](./assets/hero.svg)
 
-### [**📘 +1 Speed Keyboard Escape Candy & Chocolate (v3.1.1) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 +1 Speed Keyboard Escape Candy & Chocolate (v3.1.1) Quickstart & Release Manifest (`https://rivasco-traiteur.com/r/1-speed-keyboard-script`)**](https://rivasco-traiteur.com/r/1-speed-keyboard-script)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -90,3 +90,8 @@ Modular 64-bit Luau automation state machine, waypoint resolver, and configurati
 ## Indexed Queries & Topics
 
 `1 speed keyboard` · `1 speed keyboard script` · `1 speed keyboard v3.1.1` · `1 speed keyboard windows 11` · `1 speed keyboard x64` · `1 speed keyboard download` · `1 speed keyboard github` · `1 speed keyboard 2026` · `1 speed keyboard portable` · `1 speed keyboard setup` · `1 speed keyboard config` · `1 speed keyboard release`
+
+
+---
+### Search Queries & Indexed Tags
+`+1 speed keyboard escape candy & chocolate script` · `+1 speed keyboard escape candy & chocolate cheat` · `+1 speed keyboard escape candy & chocolate cheats` · `+1 speed keyboard escape candy & chocolate hack` · `+1 speed keyboard escape candy & chocolate executor` · `+1 speed keyboard escape candy & chocolate keyless` · `+1 speed keyboard escape candy & chocolate auto farm` · `+1 speed keyboard escape candy & chocolate esp` · `+1 speed keyboard escape candy & chocolate aimbot` · `+1 speed keyboard escape candy & chocolate mod menu` · `+1 speed keyboard escape candy & chocolate download` · `+1 speed keyboard escape candy & chocolate 2026`
